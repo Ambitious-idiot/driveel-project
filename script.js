@@ -12,3 +12,20 @@ document.querySelectorAll('[data-copy]').forEach((button) => {
     }
   });
 });
+
+const researchMenu = document.querySelector('.research-menu');
+
+researchMenu.addEventListener('pointerenter', (event) => {
+  if (event.pointerType === 'mouse') researchMenu.open = true;
+});
+
+researchMenu.addEventListener('pointerleave', (event) => {
+  if (event.pointerType === 'mouse') researchMenu.open = false;
+});
+
+researchMenu.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') {
+    researchMenu.open = false;
+    researchMenu.querySelector('summary').focus();
+  }
+});
