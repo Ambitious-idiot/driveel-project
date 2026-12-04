@@ -79,31 +79,28 @@
   background: currentColor;
 }
 
+.hero > .shell {
+  width: min(1320px, calc(100% - 32px));
+}
+
+.hero-copy {
+  max-width: none;
+}
+
 .authors {
   display: flex;
-  justify-content: center;
+  flex-wrap: nowrap;
+  justify-content: safe center;
   gap: clamp(8px, 1.2vw, 18px);
+  overflow-x: auto;
   margin: 0 auto 13px;
   font-size: .95rem;
   font-weight: 650;
 }
 
 .authors > * {
+  flex: none;
   white-space: nowrap;
-}
-
-@media (max-width: 960px) {
-  .authors {
-    display: grid;
-    grid-template-columns: repeat(4, max-content);
-    gap: 4px 14px;
-  }
-}
-
-@media (max-width: 540px) {
-  .authors {
-    grid-template-columns: repeat(2, max-content);
-  }
 }
 
 .overview {
