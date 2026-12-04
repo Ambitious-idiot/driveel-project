@@ -14,11 +14,37 @@
   font-weight: 650;
 }
 
-.research-menu summary {
+.project-name {
+  font-size: clamp(2.25rem, 4.8vw, 3rem);
+}
+
+.research-trigger {
+  padding: 8px 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
   cursor: pointer;
 }
 
-.research-menu div {
+.research-trigger::after {
+  content: "";
+  display: inline-block;
+  margin: 0 2px 3px 8px;
+  width: 6px;
+  height: 6px;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+}
+
+.research-menu:hover .research-dropdown,
+.research-menu:focus-within .research-dropdown {
+  display: block;
+}
+
+.research-dropdown {
+  display: none;
+  z-index: 1;
   position: absolute;
   top: 100%;
   left: 0;
