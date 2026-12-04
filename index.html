@@ -13,7 +13,7 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="shell header-inner">
-      <a class="brand" href="#top" aria-label="DriveEL home"><span class="brand-mark">D<span>·</span>E</span><span>DriveEL</span></a>
+      <a class="brand" href="#top" aria-label="DriveEL home">DriveEL</a>
       <nav aria-label="Primary navigation">
         <a href="#overview">Overview</a>
         <a href="#method">Method</a>
@@ -30,7 +30,7 @@
         <div class="hero-copy">
           <p class="eyebrow"><span class="eyebrow-line"></span> EXPERIENCE LEARNING FOR AUTONOMOUS DRIVING</p>
           <h1>DriveEL: Learning to Drive from Experience</h1>
-          <p class="lead">Driving policies can learn more than actions and scores. DriveEL turns their own failed trajectories into reusable behavioral guidance, then internalizes that guidance into the policy.</p>
+          <p class="lead">DriveEL helps a driving policy learn from its own experience. It uses the policy’s trajectories and evaluation feedback to put driving lessons into words, then teaches the policy to apply those lessons on its own.</p>
           <div class="authors" aria-label="Authors">
             <a href="https://ambitious-idiot.github.io/">Yuehao Song<sup>1</sup></a>
             <span>Yueting Zhu<sup>1</sup></span>
@@ -60,7 +60,7 @@
       <div class="shell two-column">
         <div>
           <p class="section-index">01 / OVERVIEW</p>
-          <h2>From a failed drive to a better policy.</h2>
+          <h2>Learning from the policy’s own driving</h2>
         </div>
         <div class="section-text">
           <p>Autonomous driving is commonly optimized with human-provided supervision, from expert demonstrations in behavior cloning to manually designed rewards in reinforcement learning. Experience learning offers another path. Agents extract reusable knowledge from their own behaviors and outcomes to improve their policies.</p>
@@ -69,7 +69,7 @@
       </div>
       <div class="shell concept-strip" aria-label="DriveEL process">
         <div><span>01</span><strong>Observe</strong><small>Collect on-policy driving behavior</small></div>
-        <div><span>02</span><strong>Extract</strong><small>Summarize failures into experience</small></div>
+        <div><span>02</span><strong>Extract</strong><small>Draw lessons from trajectories and feedback</small></div>
         <div><span>03</span><strong>Internalize</strong><small>Improve planning without added context</small></div>
       </div>
     </section>
@@ -77,11 +77,11 @@
     <section class="section section-tinted" id="method">
       <div class="shell">
         <p class="section-index">02 / METHOD</p>
-        <h2>Experience becomes training signal.</h2>
-        <p class="section-intro">DriveEL connects structured failure analysis with experience-guided supervised fine-tuning and on-policy context distillation.</p>
+        <h2>How the policy learns to use experience</h2>
+        <p class="section-intro">During training, the policy receives a written lesson as context when planning a trajectory. Where this context improves planning, on-policy distillation teaches the policy to plan without the written lesson.</p>
         <div class="figure-card">
           <img src="assets/exp_extract.pdf.png" alt="Experience extraction pipeline with frame selection, analysis, consolidation, and validation" loading="lazy">
-          <div class="figure-caption"><span>FIGURE 01</span><p>Experience extraction turns evaluated failures into concise behavioral principles.</p></div>
+          <div class="figure-caption"><span>FIGURE 01</span><p>A coach reviews the scene, the planned trajectory, and its evaluation, then describes how the policy should act in similar situations.</p></div>
         </div>
         <div class="figure-card">
           <img src="assets/training.pdf.png" alt="Two-stage DriveEL training strategy showing experience-guided SFT and experience internalization" loading="lazy">
