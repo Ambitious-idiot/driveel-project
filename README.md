@@ -6,18 +6,12 @@ A standalone, dependency-free project page for **DriveEL: Learning to Drive from
 
 Open `index.html` in a browser, or serve this directory with `python3 -m http.server 8000` and visit `http://localhost:8000`.
 
-## Publish on GitHub Pages
+## Repository and publication
 
-1. Create an empty GitHub repository, such as `driveel-project`.
-2. From this directory, run `git remote add origin git@github.com:YOUR_USERNAME/driveel-project.git` and `git push -u origin main`.
-3. In GitHub repository settings, enable Pages from the `main` branch at `/ (root)`.
+The source repository is [Ambitious-idiot/driveel-project](https://github.com/Ambitious-idiot/driveel-project). It is private for now. When ready to publish the website, enable GitHub Pages in repository settings using the `main` branch and `/ (root)`.
 
 The page uses relative asset paths, so it works at a GitHub Pages project URL without a build step.
 
-## Before public release
-
-- Confirm that the paper figures and author information are approved for public release.
-- Add the public paper and code links when they exist.
-- Replace the draft BibTeX record with the final publication record.
+The [arXiv paper](https://arxiv.org/abs/2612.01252) and its BibTeX are linked from the page. Update the citation if a peer-reviewed version appears, and add a public code link when it exists.
 
 All figures are exported from the DriveEL LaTeX project's existing PDF figures. No paper PDF or private training data is included.

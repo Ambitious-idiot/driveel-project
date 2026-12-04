@@ -18,6 +18,7 @@
         <a href="#overview">Overview</a>
         <a href="#method">Method</a>
         <a href="#results">Results</a>
+        <a href="#visualizations">Visualizations</a>
         <a href="#citation">Citation</a>
       </nav>
     </div>
@@ -43,8 +44,9 @@
           <p class="affiliations"><sup>1</sup> Huazhong University of Science &amp; Technology <span>·</span> <sup>2</sup> Horizon Robotics <span>·</span> <sup>3</sup> Anyverse Dynamics</p>
           <p class="corresponding">* Corresponding author</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#overview">Explore the project <span aria-hidden="true">↗</span></a>
-            <a class="button button-ghost" href="#citation">Citation</a>
+            <a class="button button-primary" href="https://arxiv.org/pdf/2612.01252" target="_blank" rel="noopener noreferrer">Paper <span aria-hidden="true">↗</span></a>
+            <a class="button button-ghost" href="https://arxiv.org/abs/2612.01252" target="_blank" rel="noopener noreferrer">arXiv</a>
+            <a class="button button-ghost" href="#visualizations">Visualizations</a>
           </div>
         </div>
         <figure class="hero-figure">
@@ -106,14 +108,35 @@
       </div>
     </section>
 
+    <section class="section section-tinted" id="visualizations">
+      <div class="shell">
+        <p class="section-index">04 / VISUALIZATIONS</p>
+        <h2>Driving experience in action.</h2>
+        <p class="section-intro">Qualitative examples from the paper compare trajectories before and after experience learning and show the scene-specific experience extracted from driving feedback.</p>
+        <div class="figure-card">
+          <img src="assets/main_vis.pdf.png" alt="Three driving scenes comparing Stage 1 planning without experience, Stage 1 planning with experience, and Stage 2 planning without experience" loading="lazy">
+          <div class="figure-caption"><span>QUALITATIVE COMPARISON</span><p>Experience guidance improves Stage 1 planning, and Stage 2 carries these gains into experience-free planning.</p></div>
+        </div>
+        <div class="visual-grid">
+          <figure class="figure-card"><a href="assets/additional_vis1.pdf.png" target="_blank" rel="noopener noreferrer"><img src="assets/additional_vis1.pdf.png" alt="Roundabout-exit example with extracted experience and base versus DriveEL trajectories" loading="lazy"></a><figcaption>Roundabout exit · open full size</figcaption></figure>
+          <figure class="figure-card"><a href="assets/additional_vis2.pdf.png" target="_blank" rel="noopener noreferrer"><img src="assets/additional_vis2.pdf.png" alt="Additional qualitative driving example comparing base and DriveEL trajectories" loading="lazy"></a><figcaption>Driving scenario 02 · open full size</figcaption></figure>
+          <figure class="figure-card"><a href="assets/additional_vis3.pdf.png" target="_blank" rel="noopener noreferrer"><img src="assets/additional_vis3.pdf.png" alt="Additional qualitative driving example comparing base and DriveEL trajectories" loading="lazy"></a><figcaption>Driving scenario 03 · open full size</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
     <section class="section citation-section" id="citation">
       <div class="shell two-column">
-        <div><p class="section-index">04 / CITATION</p><h2>Cite DriveEL.</h2><p>The paper link and final BibTeX record can be added when the public manuscript is released.</p></div>
+        <div><p class="section-index">05 / CITATION</p><h2>Cite DriveEL.</h2><p>The paper is available on <a href="https://arxiv.org/abs/2612.01252">arXiv</a>.</p></div>
         <div class="citation-card">
           <pre id="bibtex">@misc{song2026driveel,
-  title  = {DriveEL: Learning to Drive from Experience},
-  author = {Song, Yuehao and Zhu, Yueting and Zhang, Kaicheng and Chen, Shaoyu and Gao, Hao and Sun, Hui and Zhang, Qian and Wang, Xinggang},
-  year   = {2026}
+  title         = {DriveEL: Learning to Drive from Experience},
+  author        = {Song, Yuehao and Zhu, Yueting and Zhang, Kaicheng and Chen, Shaoyu and Gao, Hao and Sun, Hui and Zhang, Qian and Wang, Xinggang},
+  year          = {2026},
+  eprint        = {2612.01252},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2612.01252}
 }</pre>
           <button class="copy-button" type="button" data-copy="bibtex">Copy BibTeX</button>
         </div>
