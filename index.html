@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DriveEL learns autonomous driving from reusable experience extracted from on-policy behavior and feedback.">
+  <meta name="theme-color" content="#102a3c">
+  <title>DriveEL | Learning to Drive from Experience</title>
+  <link rel="icon" href="assets/hust-logo.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="#top" aria-label="DriveEL home"><span class="brand-mark">D<span>·</span>E</span><span>DriveEL</span></a>
+      <nav aria-label="Primary navigation">
+        <a href="#overview">Overview</a>
+        <a href="#method">Method</a>
+        <a href="#results">Results</a>
+        <a href="#citation">Citation</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="shell">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> EXPERIENCE LEARNING FOR AUTONOMOUS DRIVING</p>
+          <h1>DriveEL<span class="title-colon">:</span> Learning to Drive <em>from Experience</em></h1>
+          <p class="lead">Driving policies can learn more than actions and scores. DriveEL turns their own failed trajectories into reusable behavioral guidance, then internalizes that guidance into the policy.</p>
+          <div class="authors" aria-label="Authors">
+            <a href="https://ambitious-idiot.github.io/">Yuehao Song<sup>1</sup></a>
+            <span>Yueting Zhu<sup>1</sup></span>
+            <span>Kaicheng Zhang<sup>3</sup></span>
+            <span>Shaoyu Chen<sup>2</sup></span>
+            <span>Hao Gao<sup>1</sup></span>
+            <span>Hui Sun<sup>2</sup></span>
+            <span>Qian Zhang<sup>2</sup></span>
+            <span>Xinggang Wang<sup>1,*</sup></span>
+          </div>
+          <p class="affiliations"><sup>1</sup> Huazhong University of Science &amp; Technology <span>·</span> <sup>2</sup> Horizon Robotics <span>·</span> <sup>3</sup> Anyverse Dynamics</p>
+          <p class="corresponding">* Corresponding author</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#overview">Explore the project <span aria-hidden="true">↗</span></a>
+            <a class="button button-ghost" href="#citation">Citation</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="assets/teaser.pdf.png" alt="DriveEL overview comparing experience learning with other driving training paradigms" fetchpriority="high">
+          <figcaption>Learning reusable driving experience from a policy's own behavior.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section overview" id="overview">
+      <div class="shell two-column">
+        <div>
+          <p class="section-index">01 / OVERVIEW</p>
+          <h2>From a failed drive to a better policy.</h2>
+        </div>
+        <div class="section-text">
+          <p>Autonomous driving is commonly optimized with human-provided supervision, from expert demonstrations in behavior cloning to manually designed rewards in reinforcement learning. Experience learning offers another path. Agents extract reusable knowledge from their own behaviors and outcomes to improve their policies.</p>
+          <p>DriveEL analyzes on-policy trajectories, driving scenes, behavior, and evaluation feedback to produce reusable driving principles. A two-stage training strategy first teaches the policy to use these experiences and then transfers their benefits to experience-free planning.</p>
+        </div>
+      </div>
+      <div class="shell concept-strip" aria-label="DriveEL process">
+        <div><span>01</span><strong>Observe</strong><small>Collect on-policy driving behavior</small></div>
+        <div><span>02</span><strong>Extract</strong><small>Summarize failures into experience</small></div>
+        <div><span>03</span><strong>Internalize</strong><small>Improve planning without added context</small></div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="method">
+      <div class="shell">
+        <p class="section-index">02 / METHOD</p>
+        <h2>Experience becomes training signal.</h2>
+        <p class="section-intro">DriveEL connects structured failure analysis with experience-guided supervised fine-tuning and on-policy context distillation.</p>
+        <div class="figure-card">
+          <img src="assets/exp_extract.pdf.png" alt="Experience extraction pipeline with frame selection, analysis, consolidation, and validation" loading="lazy">
+          <div class="figure-caption"><span>FIGURE 01</span><p>Experience extraction turns evaluated failures into concise behavioral principles.</p></div>
+        </div>
+        <div class="figure-card">
+          <img src="assets/training.pdf.png" alt="Two-stage DriveEL training strategy showing experience-guided SFT and experience internalization" loading="lazy">
+          <div class="figure-caption"><span>FIGURE 02</span><p>Stage 1 establishes experience utilization. Stage 2 alternates experience-guided SFT and internalization to progressively improve the experience-free policy.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="results">
+      <div class="shell">
+        <p class="section-index">03 / RESULTS</p>
+        <h2>Improvement through repeated learning.</h2>
+        <p class="section-intro">The paper evaluates DriveEL on Senna-2, NAVSIM v2, and HUGSIM. The visualizations below show the training dynamics behind experience utilization and internalization.</p>
+        <div class="result-grid">
+          <figure class="result-card">
+            <img src="assets/stage1-vs-sft.pdf.png" alt="Training dynamics comparing Stage 1 experience-guided SFT and standard SFT" loading="lazy">
+            <figcaption><strong>Stage 1</strong><span>Experience guidance during supervised fine-tuning.</span></figcaption>
+          </figure>
+          <figure class="result-card">
+            <img src="assets/loop-switch-detail-composite.pdf.png" alt="Stage 2 training dynamics with alternating experience-guided SFT and internalization" loading="lazy">
+            <figcaption><strong>Stage 2</strong><span>Alternating experience utilization and internalization.</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section citation-section" id="citation">
+      <div class="shell two-column">
+        <div><p class="section-index">04 / CITATION</p><h2>Cite DriveEL.</h2><p>The paper link and final BibTeX record can be added when the public manuscript is released.</p></div>
+        <div class="citation-card">
+          <pre id="bibtex">@misc{song2026driveel,
+  title  = {DriveEL: Learning to Drive from Experience},
+  author = {Song, Yuehao and Zhu, Yueting and Zhang, Kaicheng and Chen, Shaoyu and Gao, Hao and Sun, Hui and Zhang, Qian and Wang, Xinggang},
+  year   = {2026}
+}</pre>
+          <button class="copy-button" type="button" data-copy="bibtex">Copy BibTeX</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="shell"><span>DriveEL · Learning to Drive from Experience</span><span>Project page inspired by the Senna-2 website.</span></div></footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
